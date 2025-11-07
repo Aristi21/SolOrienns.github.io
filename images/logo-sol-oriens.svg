@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <circle cx="250" cy="250" r="220" fill="#f5f2e8" stroke="#c6a55c" stroke-width="10"/>
+  <circle cx="250" cy="250" r="200" fill="none" stroke="#c6a55c" stroke-width="20" stroke-dasharray="15"/>
+  <circle cx="250" cy="250" r="160" fill="none" stroke="#1a2639" stroke-width="5"/>
+  <g fill="#c6a55c">
+    <!-- Sun rays -->
+    <polygon points="250,90 270,150 230,150"/>
+    <polygon points="250,410 270,350 230,350"/>
+    <polygon points="90,250 150,270 150,230"/>
+    <polygon points="410,250 350,270 350,230"/>
+    <polygon points="145,145 185,185 165,205 125,165"/>
+    <polygon points="355,145 315,185 335,205 375,165"/>
+    <polygon points="145,355 185,315 165,295 125,335"/>
+    <polygon points="355,355 315,315 335,295 375,335"/>
+    
+    <!-- Sun face -->
+    <circle cx="250" cy="250" r="80"/>
+  </g>
+  <g fill="#f5f2e8">
+    <!-- Face features -->
+    <ellipse cx="230" cy="230" rx="10" ry="15"/>
+    <ellipse cx="270" cy="230" rx="10" ry="15"/>
+    <path d="M230,270 Q250,290 270,270" fill="none" stroke="#f5f2e8" stroke-width="5"/>
+  </g>
+</svg>

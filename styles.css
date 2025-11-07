@@ -1,0 +1,656 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #000;
+    background-color: #fff;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-family: 'Anton', sans-serif;
+    font-size: 24px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #000;
+}
+
+nav ul li a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #000;
+}
+
+.social-icon svg {
+    width: 20px;
+    height: 20px;
+    fill: #000;
+}
+
+/* Servicios */
+.servicios-section {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 20cm;
+}
+
+.servicios-title {
+    text-align: center;
+    font-family: 'Anton', sans-serif;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.servicios-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.servicio-card {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.servicio-card img {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.servicio-card h3 {
+    font-family: 'Anton', sans-serif;
+    font-size: 18px;
+}
+/* Footer */
+footer {
+    background-color: #f0f0f0;
+    padding: 20px 0;
+    margin-top: 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-logo {
+    font-family: 'Anton', sans-serif;
+    font-size: 18px;
+    color: #000;
+}
+
+.footer-email {
+    font-family: 'Anton', sans-serif;
+    font-size: 18px;
+    color: #000;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-logo {
+    font-family: 'Anton', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.footer-email {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Página de inicio */
+.hero {
+    height: 27cm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.hero-content {
+    background-image: linear-gradient(100deg, #000000, #00000020 ), url(images/Imagen\ de\ WhatsApp\ 2025-11-03\ a\ las\ 16.46.18_4914fc28.jpg);
+    height: 100%;
+    width: 51cm;
+    background-size: cover;
+    background-position: CENTER;
+
+}
+
+.hero-content h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 48px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-align: center;
+    color: #ffcc00;
+    margin-top: 8cm;
+}
+
+.hero-content p {
+    font-size: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    color: white
+}
+
+/* Formulario de contacto */
+.contact-form {
+    background-color: #ffcc00;
+    padding: 60px 0;
+}
+
+.form-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.contact-form h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.contact-form p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group label span {
+    font-weight: normal;
+    font-size: 14px;
+}
+
+.form-group input, .form-group textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.form-group textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.form-group.checkbox {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+button[type="submit"] {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    align-self: flex-start;
+    font-family: 'Anton', sans-serif;
+    letter-spacing: 1px;
+}
+
+/* Página Acerca de */
+.about-section {
+    padding: 60px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-section h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 36px;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.about-container {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.about-text {
+    flex: 1;
+    padding-right: 30px;
+}
+
+.about-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.video-placeholder {
+    width: 100%;
+    height: 300px;
+    background-color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Página Integrantes */
+.team-section {
+    padding: 60px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+
+.team-section h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 36px;
+    margin-bottom: 60px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.team-member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.member-info {
+    max-width: 800px;
+    text-align: center;
+}
+
+.member-info h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 28px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.member-info p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Página Servicios */
+.services-section {
+    padding: 60px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.services-section h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 36px;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.service-item {
+    padding: 30px;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
+
+.service-item h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.service-item p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+    }
+    
+    nav ul {
+        margin-top: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    nav ul li {
+        margin: 5px 10px;
+    }
+    
+    .form-row {
+        flex-direction: column;
+    }
+    
+    .about-container {
+        flex-direction: column;
+    }
+    
+    .footer-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Video Section */
+.video-section {
+    padding: 60px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.video-section h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 */
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    background-color: #000;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* ODS Section */
+.ods-section {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ods-section h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.ods-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.ods-card {
+    padding: 24px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.ods-card h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ods-number {
+    display: inline-flex;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #fff;
+}
+
+.ods-1 .ods-number { background: #e5243b; }
+.ods-3 .ods-number { background: #4c9f38; }
+.ods-6 .ods-number { background: #26bde2; }
+.ods-7 .ods-number { background: #fcc30b; color: #000; }
+.ods-8 .ods-number { background: #a21942; }
+.ods-13 .ods-number { background: #3f7e44; }
+.ods-17 .ods-number { background: #19486a; }
+
+.ods-card p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Foto de integrante (Matías) */
+.team-member .member-photo {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+.team-member .member-photo img {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+}
+.team-member .member-photo figcaption {
+  font-size: 0.95rem;
+  color: #666;
+  text-align: center;
+}
+/* Imagen CEO centrada y estética */
+.CEO {
+  display: block;
+  margin: 1rem auto;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+  object-fit: cover;
+}
+@media (max-width: 768px) {
+  .CEO { max-width: 100%; border-radius: 12px; }
+}
+@media (max-width: 768px) {
+  .team-member .member-photo img { max-width: 100%; }
+}
+
+/* Sección PDF (Lienzo Canva) */
+.canvas-section {
+  padding: 2rem 1rem;
+}
+
+.canvas-section .section-title {
+  font-family: "Anton", system-ui, sans-serif;
+  text-align: center;
+  font-size: clamp(1.75rem, 2.5vw, 2.25rem);
+  margin-bottom: 1rem;
+}
+
+.canvas-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  padding: 1rem;
+}
+
+.canvas-wrapper img {
+  display: block;
+  width: 100%;
+  max-width: 780px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .canvas-wrapper {
+    padding: 0.75rem;
+  }
+  .canvas-wrapper img {
+    max-width: 100%;
+  }
+}
+.pdf-section {
+  padding: 4rem 1rem;
+}
+.pdf-section h2 {
+  font-family: 'Anton', sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+.pdf-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0,0,0,.12);
+  overflow: hidden;
+}
+.pdf-wrapper object {
+  width: 100%;
+  height: 70vh;
+  border: none;
+  display: block;
+}
+.pdf-wrapper p {
+  padding: 1rem;
+  text-align: center;
+}
+.pdf-wrapper a {
+  color: #0a66c2;
+  text-decoration: none;
+  font-weight: 500;
+}
+.pdf-wrapper a:hover { text-decoration: underline; }
+
+@media (max-width: 768px) {
+  .pdf-wrapper object { height: 60vh; }
+  .pdf-section h2 { font-size: 1.8rem; }
+}

@@ -1,0 +1,18 @@
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
+~$*
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.7z
+
+# Large data files (specific)
+images/Producto_exportado.xlsx
